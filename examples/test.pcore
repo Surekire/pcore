@@ -1,0 +1,16 @@
+$$names$$
+l(chris, jette, Falk, Steffan, Marcel, lotta)
+
+$$directions$$
+l(up, down, left, right)
+
+$$template$$
+<p>@name goes @dir</p>
+
+$$per_name$$
+<div>
+indent(for($template$, [dir], $directions$, \n),1)
+</div>
+
+$$out$$
+for($per_name$, [name], $names$, \n)

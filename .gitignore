@@ -1,2 +1,34 @@
-*.txt
-__pycache__
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+.eggs/
+.venv/
+venv/
+
+# pcore output
+pcore_output.txt
+Pcore_preview_output.txt
+
+# Tests
+.pytest_cache/
+.coverage
+htmlcov/
+
+# UI / Frontend
+ui/node_modules/
+ui/dist/
+ui/.vite/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db

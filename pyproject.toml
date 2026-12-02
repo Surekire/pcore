@@ -1,0 +1,20 @@
+[project]
+name = "pcore"
+version = "0.2.0"
+description = "Template engine with DAG semantics for procedural text generation"
+requires-python = ">=3.10"
+dependencies = [
+    "watchdog>=4.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.0",
+]
+
+[project.scripts]
+pcore = "pcore.cli:main"
+
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
